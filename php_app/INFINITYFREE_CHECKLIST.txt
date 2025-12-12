@@ -1,0 +1,131 @@
+═══════════════════════════════════════════════════════════════
+  NID APPLICATION SERVER - InfinityFree MIGRATION CHECKLIST
+═══════════════════════════════════════════════════════════════
+
+□ ধাপ 1: InfinityFree অ্যাকাউন্ট সেটআপ
+  □ https://www.infinityfree.net/ এ যান
+  □ সাইন আপ করুন
+  □ ইমেইল যাচাই করুন
+  □ ড্যাশবোর্ডে লগইন করুন
+
+□ ধাপ 2: ডোমেইন সেটআপ
+  □ Dashboard → Domains যান
+  □ ফ্রি ডোমেইন তৈরি করুন (অথবা নিজস্ব ডোমেইন)
+  □ ডোমেইন নাম নোট করুন: bangladesh-election-commission.great-site.net
+
+□ ধাপ 3: MySQL ডাটাবেস সেটআপ
+  □ Dashboard → MySQL Databases যান
+  □ নতুন ডাটাবেস তৈরি করুন
+  □ এই তথ্য নোট করুন:
+
+    Hostname:       sql304.infinityfree.com		
+    Username:      	if0_40561514	
+    Password:        hasmGKNHFvH
+    Database Name:   if0_40561514_nid_applications
+
+□ ধাপ 4: বর্তমান ডাটাবেস এক্সপোর্ট
+  □ phpMyAdmin খুলুন
+  □ nid_applications ডাটাবেস নির্বাচন করুন
+  □ Export ট্যাব ক্লিক করুন
+  □ SQL ফরম্যাট নির্বাচন করুন
+  □ Go ক্লিক করুন
+  □ nid_applications.sql ফাইল ডাউনলোড হবে
+
+□ ধাপ 5: InfinityFree এ ডাটাবেস ইমপোর্ট
+  □ InfinityFree phpMyAdmin খুলুন
+  □ আপনার ডাটাবেস নির্বাচন করুন
+  □ Import ট্যাব ক্লিক করুন
+  □ nid_applications.sql ফাইল বেছে নিন
+  □ Import বাটন ক্লিক করুন
+  ✓ সাফল্যের বার্তা দেখবেন
+
+□ ধাপ 6: FTP সেটআপ
+  □ Dashboard → Files → FTP Accounts
+  □ FTP অ্যাকাউন্ট তৈরি করুন (যদি না থাকে)
+  □ এই তথ্য নোট করুন:
+
+    Hostname: ________________________
+    Username: ________________________
+    Password: ________________________
+
+  □ FileZilla ডাউনলোড করুন: https://filezilla-project.org/
+
+□ ধাপ 7: FTP এ সংযোগ করুন
+  □ FileZilla খুলুন
+  □ File → Site Manager ক্লিক করুন
+  □ নতুন সাইট তৈরি করুন
+  □ এই তথ্য লিখুন:
+    - Host: InfinityFree FTP Hostname
+    - Username: আপনার FTP ইউজারনেম
+    - Password: আপনার FTP পাসওয়ার্ড
+  □ সংযোগ করুন
+  □ public_html ফোল্ডারে যান
+
+□ ধাপ 8: PHP ফাইল আপলোড করুন
+  □ এই ফাইলগুলি public_html এ আপলোড করুন:
+    □ init_nid_system.php
+    □ submit_form.html
+    □ submit_application.php
+    □ nid_dashboard.php
+    □ nid_view.php
+    □ nid_update_status.php
+    □ config.php (পরবর্তী ধাপে আপডেট করবেন)
+    □ db.php
+    □ NID_SETUP.md
+    □ nid_index.html
+
+□ ধাপ 9: config.php আপডেট করুন
+
+  BEFORE (বর্তমান):
+  define('DB_HOST', 'localhost');
+  define('DB_USER', 'root');
+  define('DB_PASS', '');
+
+  AFTER (নতুন - InfinityFree মানগুলি):
+  define('DB_HOST', '___________________');  // Hostname
+  define('DB_USER', '___________________');  // Username
+  define('DB_PASS', '___________________');  // Password
+  define('DB_NAME', '__________________');  // Database Name
+  define('BASE_URL', 'https://yourdomain.ml/');
+
+  □ সংরক্ষিত config.php FTP এ আপলোড করুন
+
+□ ধাপ 10: অ্যাপ্লিকেশন চেষ্টা করুন
+  □ ব্রাউজার খুলুন
+  □ এই URL যান: https://yourdomain.ml/nid_index.html
+  □ সবকিছু লোড হলে ✓ সাফল্য!
+  □ Dashboard যান: https://yourdomain.ml/nid_dashboard.php
+  □ নতুন অ্যাপ্লিকেশন জমা দিয়ে টেস্ট করুন
+
+═══════════════════════════════════════════════════════════════
+
+দ্রুত সমস্যা সমাধান:
+
+❌ "Database connection failed"
+   → config.php এ Hostname, Username, Password চেক করুন
+
+❌ "দোমেইন খুঁজে পাচ্ছি না"
+   → DNS সংক্রমণের জন্য 24 ঘণ্টা অপেক্ষা করুন
+
+❌ "বাংলা টেক্সট বিকৃত দেখাচ্ছে"
+   → phpMyAdmin → Collation utf8mb4_unicode_ci সেট করুন
+
+❌ "ফাইল আপলোড হচ্ছে না"
+   → FTP পারমিশন চেক করুন (Write অনুমতি প্রয়োজন)
+
+═══════════════════════════════════════════════════════════════
+
+সময়সীমা: সাধারণত 30-45 মিনিট
+
+প্রয়োজনীয় জিনিস:
+- ইন্টারনেট সংযোগ
+- ওয়েব ব্রাউজার
+- FTP ক্লায়েন্ট (FileZilla - বিনামূল্যে)
+- আপনার বর্তমান ডাটাবেসের ব্যাকআপ (SQL ফাইল)
+
+═══════════════════════════════════════════════════════════════
+
+অতিরিক্ত সাহায্য দরকার?
+আরো বিস্তারিত গাইড দেখুন: INFINITYFREE_DEPLOYMENT.md
+
+═══════════════════════════════════════════════════════════════

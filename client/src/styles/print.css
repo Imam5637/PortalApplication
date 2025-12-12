@@ -1,0 +1,136 @@
+@media print {
+  /* Hide non-printable elements */
+  button,
+  .flex.items-center.gap-3,
+  .flex.items-center.gap-2,
+  [class*="shadow"],
+  .hover\:bg-gray-50,
+  .hover\:bg-muted\/50 {
+    display: none !important;
+  }
+
+  /* Layout for print */
+  body {
+    margin: 0;
+    padding: 20px;
+    background: white;
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  /* Card styling for print */
+  .rounded-xl,
+  .rounded-lg,
+  .rounded,
+  .border {
+    border: 1px solid #ccc !important;
+    page-break-inside: avoid;
+  }
+
+  /* Table styling */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    page-break-inside: avoid;
+  }
+
+  thead {
+    background-color: #f0f0f0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  th, td {
+    border: 1px solid #ddd !important;
+    padding: 8px !important;
+    text-align: left;
+  }
+
+  /* Title and headers */
+  h1, h2, h3 {
+    page-break-after: avoid;
+    margin-top: 15px;
+    margin-bottom: 10px;
+  }
+
+  h1 {
+    font-size: 18px;
+    font-weight: bold;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+  }
+
+  h3 {
+    font-size: 13px;
+    font-weight: bold;
+    color: #0066cc;
+    margin-top: 20px;
+  }
+
+  /* Sections order */
+  .space-y-6 > div {
+    page-break-inside: avoid;
+    margin-bottom: 20px;
+  }
+
+  /* Status badge */
+  [class*="Badge"] {
+    border: 1px solid #ccc !important;
+    padding: 4px 8px !important;
+    display: inline-block;
+  }
+
+  /* Info boxes */
+  .bg-white,
+  .bg-primary,
+  .bg-emerald,
+  .bg-red {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Remove background colors except important ones */
+  .bg-muted,
+  .bg-muted\/50 {
+    background: white !important;
+  }
+
+  /* Ensure content is visible */
+  .text-foreground,
+  .text-gray-900 {
+    color: #000 !important;
+  }
+
+  /* Card info and delivery info section order */
+  .grid.grid-cols-1.md\:grid-cols-2 {
+    page-break-inside: avoid;
+  }
+
+  /* Applied Changes should come first in print */
+  .space-y-2:first-child {
+    order: 1;
+  }
+
+  /* Row separators */
+  .border-b {
+    border-bottom: 1px solid #ddd !important;
+  }
+
+  /* Prevent orphaned content */
+  p, span, div {
+    page-break-inside: avoid;
+  }
+
+  /* Print margins */
+  @page {
+    margin: 0.5in;
+  }
+
+  /* Alternating row colors for readability */
+  tr:nth-child(even) td {
+    background-color: #f9f9f9 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

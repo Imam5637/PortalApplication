@@ -1,0 +1,115 @@
+আবেদনকারীর তথ্য (Applicant Information)
+আবেদনকারীর নাম (Applicant Name) *
+আবেদনকারীর পূর্ণ নাম লিখুন
+এই নামটি Pending Applications এ দেখানো হবে
+
+বর্তমান তথ্য (Current Information)
+Name (Bengali)
+বাংলায় নাম লিখুন
+Name (English)
+Enter name in English
+Date of Birth
+
+dd/mm/yyyy
+Birth Registration
+জন্ম নিবন্ধন নম্বর
+Blood Group
+রক্তের গ্রুপ (যেমন: A+, B+, O+)
+Father's Name
+পিতার নাম
+Father's NID
+পিতার জাতীয় পরিচয়পত্র নম্বর
+Mother's Name
+মাতার নাম
+Mother's NID
+মাতার জাতীয় পরিচয়পত্র নম্বর
+Marital Status
+বৈবাহিক অবস্থা (যেমন: বিবাহিত, অবিবাহিত)
+Spouse's Name
+স্বামী/স্ত্রীর নাম
+Spouse's NID
+স্বামী/স্ত্রীর জাতীয় পরিচয়পত্র নম্বর
+Educational Qualifications
+শিক্ষাগত যোগ্যতা
+Mobile Number
+মোবাইল নম্বর
+চাহিত তথ্য (Requested Information)
+Name (Bengali)
+বাংলায় নাম লিখুন
+Name (English)
+Enter name in English
+Date of Birth
+
+dd/mm/yyyy
+Birth Registration
+জন্ম নিবন্ধন নম্বর
+Blood Group
+রক্তের গ্রুপ (যেমন: A+, B+, O+)
+Father's Name
+পিতার নাম
+Father's NID
+পিতার জাতীয় পরিচয়পত্র নম্বর
+Mother's Name
+মাতার নাম
+Mother's NID
+মাতার জাতীয় পরিচয়পত্র নম্বর
+Marital Status
+বৈবাহিক অবস্থা (যেমন: বিবাহিত, অবিবাহিত)
+Spouse's Name
+স্বামী/স্ত্রীর নাম
+Spouse's NID
+স্বামী/স্ত্রীর জাতীয় পরিচয়পত্র নম্বর
+Educational Qualifications
+শিক্ষাগত যোগ্যতা
+Mobile Number
+মোবাইল নম্বর
+Document Attachments
+Upload required documents for verification
+
+BIRTH CERTIFICATE
+No file chosen
+OTHER
+No file chosen
+AFFIDAVIT
+No file chosen
+AFFIDAVIT 02
+No file chosen
+F M NID
+No file chosen
+PASSPORT
+No file chosen
+B S NID
+No file chosen
+ADMIT CARD
+No file chosen
+Supported document types: pdf, png, jpg, jpeg
+Maximum file size: 5MB per file
+
+Application Details
+Source:
+CMS
+Serial number:
+NIDCA2475773
+Delivery Type:
+REGULAR
+NID:
+8216083504
+Card Info
+Create By:
+nur_01
+Issue Type:
+MODIFIED
+Reason:
+NID_INFO
+Category:
+Ka,kha,Gha
+Transaction Details
+Transaction ID:
+IUHGTE7EY890
+Bank:
+BKASH_LIMITED
+Payment Mode:
+MOBILE_BANKING
+Amount (TK):
+230
+Submit Application
